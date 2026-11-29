@@ -8,13 +8,33 @@
   ],
   "name": {
     "en": "BLE Christmas Lights",
+    "nl": "BLE Kerstverlichting",
     "de": "BLE Weihnachts-Beleuchtung",
-    "nl": "BLE Kerstverlichting"
+    "fr": "Guirlandes de Noël BLE",
+    "es": "Luces de Navidad BLE",
+    "it": "Luci di Natale BLE",
+    "da": "BLE Julelys",
+    "sv": "BLE Julbelysning",
+    "no": "BLE Julelys",
+    "pl": "Lampki świąteczne BLE",
+    "ru": "Рождественские гирлянды BLE",
+    "ar": "أضواء عيد الميلاد BLE",
+    "ko": "BLE 크리스마스 조명"
   },
   "description": {
-    "en": "Homey app for bluetooth LED lights",
-    "de": "Homey App für Bluetooth LED Beleuchtung",
-    "nl": "Homey app voor bluetooth LED verlichting"
+    "en": "Control your Bluetooth LED lights",
+    "nl": "Bedien je Bluetooth LED-verlichting",
+    "de": "Steuere deine Bluetooth-LED-Beleuchtung",
+    "fr": "Contrôlez vos lumières LED Bluetooth",
+    "es": "Controla tus luces LED Bluetooth",
+    "it": "Controlla le tue luci LED Bluetooth",
+    "da": "Styr dine Bluetooth LED-lys",
+    "sv": "Styr dina Bluetooth LED-lampor",
+    "no": "Styr Bluetooth LED-lysene dine",
+    "pl": "Steruj lampkami LED Bluetooth",
+    "ru": "Управляйте Bluetooth-светодиодами",
+    "ar": "تحكم في أضواء LED عبر البلوتوث",
+    "ko": "블루투스 LED 조명을 제어하세요"
   },
   "category": [
     "lights"
@@ -23,23 +43,11 @@
     "en": [
       "christmas",
       "xmas",
-      "led",
       "lights",
-      "cluster",
       "bluetooth",
       "BLE",
-      "novolink",
-      "lumineo",
-      "happylighting"
-    ],
-    "de": [
-      "Weihnachten",
-      "X-MAS",
-      "LED",
-      "Lichter",
-      "Cluster",
-      "Bluetooth",
-      "BLE",
+      "led",
+      "cluster",
       "novolink",
       "lumineo",
       "happylighting"
@@ -47,11 +55,143 @@
     "nl": [
       "kerst",
       "kerstmis",
-      "led",
       "verlichting",
-      "cluster",
       "bluetooth",
       "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "de": [
+      "Weihnachten",
+      "X-MAS",
+      "Lichter",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "fr": [
+      "noël",
+      "guirlande",
+      "lumières",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "es": [
+      "navidad",
+      "guirnalda",
+      "luces",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "it": [
+      "natale",
+      "luci",
+      "luminarie",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "da": [
+      "jul",
+      "julelys",
+      "lys",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "sv": [
+      "jul",
+      "julbelysning",
+      "ljus",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "no": [
+      "jul",
+      "julelys",
+      "lys",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "pl": [
+      "święta",
+      "lampki",
+      "oświetlenie",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "ru": [
+      "рождество",
+      "гирлянда",
+      "огни",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "ar": [
+      "عيد الميلاد",
+      "أضواء",
+      "إضاءة",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
+      "novolink",
+      "lumineo",
+      "happylighting"
+    ],
+    "ko": [
+      "크리스마스",
+      "조명",
+      "전구",
+      "bluetooth",
+      "BLE",
+      "led",
+      "cluster",
       "novolink",
       "lumineo",
       "happylighting"
@@ -66,7 +206,7 @@
     "email": "gruijter@hotmail.com"
   },
   "copyright": "Robin de Gruijter (gruijter@hotmail.com)",
-  "license": " GPL-3.0-or-later",
+  "license": "GPL-3.0-or-later",
   "contributors": {
     "developers": [
       {

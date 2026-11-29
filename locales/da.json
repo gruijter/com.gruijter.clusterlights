@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "BLE Julelys",
+    "loggingLegend": "Fejlfindingslogs",
+    "getLogs": "Opdater",
+    "deleteLogs": "Slet",
+    "logsDeleted": "Logs slettet"
+  },
+  "errors": {
+    "unreachable": "Lyset kan ikke nås. Tjek at det er tændt og tæt på Homey.",
+    "busy": "For mange kommandoer. Prøv igen om lidt.",
+    "noRandomModes": "Ingen effekter valgt i enhedsindstillingerne."
+  }
+}

@@ -1,8 +1,14 @@
 {
-    "settings": {
-        "title":            "BLE Christmas Lights App",
-        "loggingLegend":    "Debug Logs",
-        "getLogs":          "refresh",
-        "deleteLogs":       "delete"
-    }
+  "settings": {
+    "title": "BLE Christmas Lights",
+    "loggingLegend": "Debug logs",
+    "getLogs": "Refresh",
+    "deleteLogs": "Delete",
+    "logsDeleted": "Logs deleted"
+  },
+  "errors": {
+    "unreachable": "Light not reachable. Check that it is on and near Homey.",
+    "busy": "Too many commands. Try again shortly.",
+    "noRandomModes": "No effects selected in the device settings."
+  }
 }

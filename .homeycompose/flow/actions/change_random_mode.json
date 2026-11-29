@@ -1,15 +1,25 @@
 {
   "id": "change_random_mode",
   "title": {
-    "en": "Random mode",
-    "de": "Zufallsmodus",
-    "nl": "Willekeurig effect"
+    "en": "Set random mode",
+    "nl": "Stel willekeurig effect in",
+    "de": "Zufallsmodus einstellen",
+    "fr": "Définir un effet aléatoire",
+    "es": "Establecer efecto aleatorio",
+    "it": "Imposta effetto casuale",
+    "da": "Indstil tilfældig effekt",
+    "sv": "Ställ in slumpmässig effekt",
+    "no": "Angi tilfeldig effekt",
+    "pl": "Ustaw losowy efekt",
+    "ru": "Установить случайный эффект",
+    "ar": "تعيين تأثير عشوائي",
+    "ko": "무작위 효과 설정"
   },
   "args": [
     {
       "name": "device",
       "type": "device",
-      "filter": "driver_id=cluster_light||lumineo||happylighting"
+      "filter": "driver_id=cluster_light|lumineo|happylighting"
     }
   ]
 }

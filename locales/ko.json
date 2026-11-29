@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "BLE 크리스마스 조명",
+    "loggingLegend": "디버그 로그",
+    "getLogs": "새로고침",
+    "deleteLogs": "삭제",
+    "logsDeleted": "로그가 삭제되었습니다"
+  },
+  "errors": {
+    "unreachable": "조명에 연결할 수 없습니다. 켜져 있고 Homey 가까이에 있는지 확인하세요.",
+    "busy": "명령이 너무 많습니다. 잠시 후 다시 시도하세요.",
+    "noRandomModes": "기기 설정에서 선택된 효과가 없습니다."
+  }
+}

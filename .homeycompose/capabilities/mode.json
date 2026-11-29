@@ -1,73 +1,164 @@
 {
   "type": "enum",
   "title": {
-    "en": "mode",
+    "en": "Mode",
+    "nl": "Effect",
     "de": "Modus",
-    "nl": "effect"
+    "fr": "Mode",
+    "es": "Modo",
+    "it": "Modalità",
+    "da": "Tilstand",
+    "sv": "Läge",
+    "no": "Modus",
+    "pl": "Tryb",
+    "ru": "Режим",
+    "ar": "الوضع",
+    "ko": "모드"
   },
   "desc": {
-    "en": "Mode of the light",
-    "de": "Licht-Effekt",
-    "nl": "licht effect"
+    "en": "Light effect",
+    "nl": "Lichteffect",
+    "de": "Lichteffekt",
+    "fr": "Effet lumineux",
+    "es": "Efecto de luz",
+    "it": "Effetto luce",
+    "da": "Lyseffekt",
+    "sv": "Ljuseffekt",
+    "no": "Lyseffekt",
+    "pl": "Efekt świetlny",
+    "ru": "Световой эффект",
+    "ar": "تأثير الإضاءة",
+    "ko": "조명 효과"
   },
   "values": [
     {
       "id": "wave",
       "title": {
-        "en": "wave",
+        "en": "Wave",
+        "nl": "Golven",
         "de": "Impuls",
-        "nl": "golven"
+        "fr": "Vague",
+        "es": "Onda",
+        "it": "Onda",
+        "da": "Bølge",
+        "sv": "Våg",
+        "no": "Bølge",
+        "pl": "Fala",
+        "ru": "Волна",
+        "ar": "موجة",
+        "ko": "물결"
       }
     },
     {
       "id": "phase",
       "title": {
-        "en": "phase",
+        "en": "Phase",
+        "nl": "Faseren",
         "de": "Stufe",
-        "nl": "faseren"
+        "fr": "Phase",
+        "es": "Fase",
+        "it": "Fase",
+        "da": "Fase",
+        "sv": "Fas",
+        "no": "Fase",
+        "pl": "Faza",
+        "ru": "Фаза",
+        "ar": "مراحل",
+        "ko": "단계"
       }
     },
     {
       "id": "phasedFadeAway",
       "title": {
-        "en": "phased fade",
-        "de": "stufenweise ausblenden",
-        "nl": "fase vervagen"
+        "en": "Phased fade",
+        "nl": "Fase vervagen",
+        "de": "Stufenweise ausblenden",
+        "fr": "Fondu par phases",
+        "es": "Desvanecer por fases",
+        "it": "Dissolvenza a fasi",
+        "da": "Faseopdelt udtoning",
+        "sv": "Fasvis uttoning",
+        "no": "Fasevis falming",
+        "pl": "Fazowe wygaszanie",
+        "ru": "Поэтапное угасание",
+        "ar": "تلاشي متدرج",
+        "ko": "단계별 페이드"
       }
     },
     {
       "id": "phasedTwinkle",
       "title": {
-        "en": "phased twinkle",
-        "de": "stufenweise blinken",
-        "nl": "fase twinkel"
+        "en": "Phased twinkle",
+        "nl": "Fase twinkelen",
+        "de": "Stufenweise blinken",
+        "fr": "Scintillement par phases",
+        "es": "Destello por fases",
+        "it": "Scintillio a fasi",
+        "da": "Faseopdelt glimt",
+        "sv": "Fasvis glitter",
+        "no": "Fasevis glitring",
+        "pl": "Fazowe migotanie",
+        "ru": "Поэтапное мерцание",
+        "ar": "وميض متدرج",
+        "ko": "단계별 반짝임"
       }
     },
     {
       "id": "fadeAway",
       "title": {
-        "en": "fade away",
-        "de": "ausblenden",
-        "nl": "vervagen"
+        "en": "Fade away",
+        "nl": "Vervagen",
+        "de": "Ausblenden",
+        "fr": "Fondu",
+        "es": "Desvanecer",
+        "it": "Dissolvenza",
+        "da": "Udtoning",
+        "sv": "Tona ut",
+        "no": "Falming",
+        "pl": "Wygaszanie",
+        "ru": "Угасание",
+        "ar": "تلاشي",
+        "ko": "페이드"
       }
     },
     {
       "id": "fastTwinkle",
       "title": {
-        "en": "fast Twinkle",
-        "de": "schnell blinken",
-        "nl": "snel twinkel"
+        "en": "Fast twinkle",
+        "nl": "Snel twinkelen",
+        "de": "Schnell blinken",
+        "fr": "Scintillement rapide",
+        "es": "Destello rápido",
+        "it": "Scintillio veloce",
+        "da": "Hurtig glimt",
+        "sv": "Snabbt glitter",
+        "no": "Rask glitring",
+        "pl": "Szybkie migotanie",
+        "ru": "Быстрое мерцание",
+        "ar": "وميض سريع",
+        "ko": "빠른 반짝임"
       }
     },
     {
       "id": "stayOn",
       "title": {
-        "en": "stay on",
-        "de": "kontinuierlich leuchten",
-        "nl": "continu aan"
+        "en": "Stay on",
+        "nl": "Continu aan",
+        "de": "Kontinuierlich leuchten",
+        "fr": "Allumé fixe",
+        "es": "Fijo",
+        "it": "Fisso",
+        "da": "Konstant tændt",
+        "sv": "Fast sken",
+        "no": "Konstant på",
+        "pl": "Stałe świecenie",
+        "ru": "Постоянно",
+        "ar": "ثابت",
+        "ko": "계속 켜짐"
       }
     }
   ],
   "getable": true,
-  "setable": true
+  "setable": true,
+  "uiComponent": "picker"
 }

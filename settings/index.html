@@ -1,69 +1,48 @@
 <!doctype html>
 <html>
 	<head>
-		<!-- The '/homey.js' script must be included in your settings view to work -->
 		<script type="text/javascript" src="/homey.js" data-origin="settings"></script>
-		<script type="text/javascript" src="/manager/webserver/assets/js/jquery.js"></script>
 	</head>
 	<body>
-		<h1 data-i18n="settings.title"> </h1>
-
-		<!-- Logging panel -->
-		<div id="panel-1" class="panel">
-			<fieldset>
-				<legend data-i18n="settings.loggingLegend"> </legend>
-				<button type="button" class="right" id="button_getlog" onclick="showLogs()" data-i18n="settings.getLogs">Get Logs</button>
-				<button type="button" class="right" id="button_deletelog" onclick="deleteLogs()" data-i18n="settings.deleteLogs">Delete Logs</button>
-				<textarea id="loglines" style="width:98%; height:98%" rows=30></textarea>
-				<!-- <div id="loglines"></div> -->
-			</fieldset>
-		</div>
+		<h1 class="homey-title" data-i18n="settings.title"></h1>
+		<fieldset class="homey-form-fieldset">
+			<legend class="homey-form-legend" data-i18n="settings.loggingLegend"></legend>
+			<button type="button" class="homey-button-secondary-small" id="getLogs" data-i18n="settings.getLogs"></button>
+			<button type="button" class="homey-button-danger-small" id="deleteLogs" data-i18n="settings.deleteLogs"></button>
+			<textarea id="logLines" class="homey-form-textarea" rows="30" readonly style="box-sizing: border-box; width: 100%;"></textarea>
+		</fieldset>
 
 		<script type="text/javascript">
+			function onHomeyReady(Homey) {
+				const logLines = document.getElementById('logLines');
 
-			var currentValues = {};
-			var HomeyAPI = null;
+				function showLogs() {
+					logLines.value = '';
+					Homey.api('GET', '/getlogs/', null, (err, result) => {
+						if (err) {
+							logLines.value = err.message || err;
+							return;
+						}
+						logLines.value = result
+							.reverse()
+							.map((line) => line.replace(' [log]', '').replace(' [ManagerDrivers]', ''))
+							.join('');
+					});
+				}
 
-			function onHomeyReady(Homey){
-				HomeyAPI = Homey;
+				function deleteLogs() {
+					Homey.api('GET', '/deletelogs/', null, (err) => {
+						if (err) Homey.alert(err.message || err, 'error');
+						else Homey.alert(Homey.__('settings.logsDeleted'), 'info');
+						showLogs();
+					});
+				}
+
+				document.getElementById('getLogs').addEventListener('click', showLogs);
+				document.getElementById('deleteLogs').addEventListener('click', deleteLogs);
 				Homey.ready();
 				showLogs();
 			}
-
-			function displayLogs(lines) {
-				$('#loglines').html(lines);
-			}
-
-			function showLogs() {
-				displayLogs('');
-				Homey.api('GET', 'getlogs/', null, (err, result) => {
-					if (!err) {
-						let lines = '';
-						result
-							.reverse()
-							.forEach((line) => {
-								const logLine = line
-									.replace(' [log]', '')
-									// .replace(' [App]', '')
-									.replace(' [ManagerDrivers]', '');
-								lines += `${logLine}\n`;
-							});
-						displayLogs(lines);
-					} else {
-						displayLogs(err);
-					}
-				});
-			}
-
-			function deleteLogs() {
-				HomeyAPI.api('GET', 'deletelogs/', (err) => {
-					if (err) {
-						HomeyAPI.alert(err.message, 'error'); // [, String icon], Function callback )
-					} else { HomeyAPI.alert('Logs deleted!', 'info'); }
-				});
-				showLogs();
-			}
-
 		</script>
 	</body>
 </html>

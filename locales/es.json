@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "Luces de Navidad BLE",
+    "loggingLegend": "Registros de depuración",
+    "getLogs": "Actualizar",
+    "deleteLogs": "Eliminar",
+    "logsDeleted": "Registros eliminados"
+  },
+  "errors": {
+    "unreachable": "Luz no accesible. Comprueba que esté encendida y cerca de Homey.",
+    "busy": "Demasiados comandos. Inténtalo de nuevo en breve.",
+    "noRandomModes": "No hay efectos seleccionados en los ajustes del dispositivo."
+  }
+}

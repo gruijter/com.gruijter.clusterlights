@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "Luci di Natale BLE",
+    "loggingLegend": "Log di debug",
+    "getLogs": "Aggiorna",
+    "deleteLogs": "Elimina",
+    "logsDeleted": "Log eliminati"
+  },
+  "errors": {
+    "unreachable": "Luce non raggiungibile. Verifica che sia accesa e vicina a Homey.",
+    "busy": "Troppi comandi. Riprova tra poco.",
+    "noRandomModes": "Nessun effetto selezionato nelle impostazioni del dispositivo."
+  }
+}

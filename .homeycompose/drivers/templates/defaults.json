@@ -1,0 +1,215 @@
+{
+  "class": "light",
+  "capabilities": [
+    "onoff",
+    "dim",
+    "mode"
+  ],
+  "capabilitiesOptions": {
+    "mode": {
+      "title": {
+        "en": "Mode",
+        "nl": "Effect",
+        "de": "Modus",
+        "fr": "Mode",
+        "es": "Modo",
+        "it": "Modalità",
+        "da": "Tilstand",
+        "sv": "Läge",
+        "no": "Modus",
+        "pl": "Tryb",
+        "ru": "Режим",
+        "ar": "الوضع",
+        "ko": "모드"
+      },
+      "showTitle": true
+    }
+  },
+  "energy": {
+    "approximation": {
+      "usageOn": 6,
+      "usageOff": 1.5
+    }
+  },
+  "pair": [
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": {
+        "en": "Random mode",
+        "nl": "Willekeurig effect",
+        "de": "Zufallsmodus",
+        "fr": "Effet aléatoire",
+        "es": "Efecto aleatorio",
+        "it": "Effetto casuale",
+        "da": "Tilfældig effekt",
+        "sv": "Slumpmässig effekt",
+        "no": "Tilfeldig effekt",
+        "pl": "Losowy efekt",
+        "ru": "Случайный эффект",
+        "ar": "تأثير عشوائي",
+        "ko": "무작위 효과"
+      },
+      "children": [
+        {
+          "id": "wave",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Wave",
+            "nl": "Golven",
+            "de": "Impuls",
+            "fr": "Vague",
+            "es": "Onda",
+            "it": "Onda",
+            "da": "Bølge",
+            "sv": "Våg",
+            "no": "Bølge",
+            "pl": "Fala",
+            "ru": "Волна",
+            "ar": "موجة",
+            "ko": "물결"
+          }
+        },
+        {
+          "id": "phase",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Phase",
+            "nl": "Faseren",
+            "de": "Stufe",
+            "fr": "Phase",
+            "es": "Fase",
+            "it": "Fase",
+            "da": "Fase",
+            "sv": "Fas",
+            "no": "Fase",
+            "pl": "Faza",
+            "ru": "Фаза",
+            "ar": "مراحل",
+            "ko": "단계"
+          }
+        },
+        {
+          "id": "phasedFadeAway",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Phased fade",
+            "nl": "Fase vervagen",
+            "de": "Stufenweise ausblenden",
+            "fr": "Fondu par phases",
+            "es": "Desvanecer por fases",
+            "it": "Dissolvenza a fasi",
+            "da": "Faseopdelt udtoning",
+            "sv": "Fasvis uttoning",
+            "no": "Fasevis falming",
+            "pl": "Fazowe wygaszanie",
+            "ru": "Поэтапное угасание",
+            "ar": "تلاشي متدرج",
+            "ko": "단계별 페이드"
+          }
+        },
+        {
+          "id": "phasedTwinkle",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Phased twinkle",
+            "nl": "Fase twinkelen",
+            "de": "Stufenweise blinken",
+            "fr": "Scintillement par phases",
+            "es": "Destello por fases",
+            "it": "Scintillio a fasi",
+            "da": "Faseopdelt glimt",
+            "sv": "Fasvis glitter",
+            "no": "Fasevis glitring",
+            "pl": "Fazowe migotanie",
+            "ru": "Поэтапное мерцание",
+            "ar": "وميض متدرج",
+            "ko": "단계별 반짝임"
+          }
+        },
+        {
+          "id": "fadeAway",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Fade away",
+            "nl": "Vervagen",
+            "de": "Ausblenden",
+            "fr": "Fondu",
+            "es": "Desvanecer",
+            "it": "Dissolvenza",
+            "da": "Udtoning",
+            "sv": "Tona ut",
+            "no": "Falming",
+            "pl": "Wygaszanie",
+            "ru": "Угасание",
+            "ar": "تلاشي",
+            "ko": "페이드"
+          }
+        },
+        {
+          "id": "fastTwinkle",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Fast twinkle",
+            "nl": "Snel twinkelen",
+            "de": "Schnell blinken",
+            "fr": "Scintillement rapide",
+            "es": "Destello rápido",
+            "it": "Scintillio veloce",
+            "da": "Hurtig glimt",
+            "sv": "Snabbt glitter",
+            "no": "Rask glitring",
+            "pl": "Szybkie migotanie",
+            "ru": "Быстрое мерцание",
+            "ar": "وميض سريع",
+            "ko": "빠른 반짝임"
+          }
+        },
+        {
+          "id": "stayOn",
+          "type": "checkbox",
+          "value": true,
+          "label": {
+            "en": "Stay on",
+            "nl": "Continu aan",
+            "de": "Kontinuierlich leuchten",
+            "fr": "Allumé fixe",
+            "es": "Fijo",
+            "it": "Fisso",
+            "da": "Konstant tændt",
+            "sv": "Fast sken",
+            "no": "Konstant på",
+            "pl": "Stałe świecenie",
+            "ru": "Постоянно",
+            "ar": "ثابت",
+            "ko": "계속 켜짐"
+          }
+        }
+      ]
+    }
+  ],
+  "connectivity": [
+    "ble"
+  ],
+  "platforms": [
+    "local"
+  ]
+}

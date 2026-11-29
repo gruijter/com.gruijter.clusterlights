@@ -1,6 +1,6 @@
 {
   "name": "com.gruijter.clusterlights",
-  "version": "2.0.0",
+  "version": "2.1.2",
   "private": false,
   "license": "GPL-3.0-or-later",
   "main": "app.js",
@@ -8,8 +8,18 @@
     "type": "git",
     "url": "git://github.com/gruijter/com.gruijter.clusterlights.git"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "@types/homey": "npm:homey-apps-sdk-v3-types@^1.8.4",
+    "eslint": "^8.57.1",
+    "eslint-config-athom": "^4.0.2"
+  },
   "dependencies": {
     "fixture-stdout": "^0.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "lint": "eslint --ext .js --ignore-path .gitignore ."
   }
 }

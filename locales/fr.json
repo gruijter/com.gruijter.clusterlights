@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "Guirlandes de Noël BLE",
+    "loggingLegend": "Journaux de débogage",
+    "getLogs": "Actualiser",
+    "deleteLogs": "Supprimer",
+    "logsDeleted": "Journaux supprimés"
+  },
+  "errors": {
+    "unreachable": "Lumière injoignable. Vérifiez qu'elle est allumée et proche de Homey.",
+    "busy": "Trop de commandes. Réessayez dans un instant.",
+    "noRandomModes": "Aucun effet sélectionné dans les réglages de l'appareil."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "BLE Julbelysning",
+    "loggingLegend": "Felsökningsloggar",
+    "getLogs": "Uppdatera",
+    "deleteLogs": "Radera",
+    "logsDeleted": "Loggar raderade"
+  },
+  "errors": {
+    "unreachable": "Lampan går inte att nå. Kontrollera att den är på och nära Homey.",
+    "busy": "För många kommandon. Försök igen strax.",
+    "noRandomModes": "Inga effekter valda i enhetsinställningarna."
+  }
+}

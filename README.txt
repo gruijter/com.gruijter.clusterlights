@@ -1,15 +1,15 @@
-Control Bluetooth Low Energy (BLE) christmas lights.
+Control Bluetooth (BLE) Christmas and LED lights with Homey.
 
-You can do these actions from the Homey mobile app or from a flow:
-
+From the Homey app or a flow you can:
 * turn the lights on and off
-* dim the lights
-* set the colour
-* set the light effect
+* dim them
+* set the colour (HappyLighting)
+* set a light effect
 * set a random light effect (flow only)
 
-Setup in Homey:
-Go to devices and select the right driver. Presently three brands of BLE lights are supported: Novolink (action), happylighting and Lumineo. If you would like to have an additional brand integrated, let me know.
+Supported: Novolink (Action), HappyLighting (Triones) and Lumineo. Want another brand? Let me know.
 
-Controlling BLE lights:
-Since this app uses Bluetooth Low Energy (BLE), the maximum distance between Homey and the light is around 10 meters. If you have intermittend issues, try moving the lights closer to Homey. Due to the nature of BLE (and how Homey has implemented it), it takes some time for Homey to connect to the light. This means that it takes 5 to 10 seconds before a command takes effect. After sending the first command you can send new commands much faster. 30 seconds after the last command, Homey will disconnect the light again. Please note that BLE only allows one connection at at time. So Homey is not able to find or control the lights if you are connected via another device, and vice versa.
+Tips:
+* Keep the lights within about 10 meters of Homey.
+* The first command takes 5 to 10 seconds, because Homey has to connect first. Next commands are faster. Homey disconnects 30 seconds after the last command.
+* A light accepts only one Bluetooth connection. Close other apps that are connected to it.

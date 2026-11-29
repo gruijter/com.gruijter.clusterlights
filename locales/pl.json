@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "title": "Lampki świąteczne BLE",
+    "loggingLegend": "Logi debugowania",
+    "getLogs": "Odśwież",
+    "deleteLogs": "Usuń",
+    "logsDeleted": "Logi usunięte"
+  },
+  "errors": {
+    "unreachable": "Lampka nieosiągalna. Sprawdź, czy jest włączona i blisko Homey.",
+    "busy": "Zbyt wiele poleceń. Spróbuj ponownie za chwilę.",
+    "noRandomModes": "Nie wybrano efektów w ustawieniach urządzenia."
+  }
+}
