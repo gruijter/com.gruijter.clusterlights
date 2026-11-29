@@ -1,3 +1,4 @@
+2.2.0 29.11.2026 Errors are now shown when a light cannot be reached. Improved reconnecting. Fixed setting red and white. Added 10 languages. Minor other fixes and improvements.
 2.1.2 23.12.2023 Improved error logging and ledService reconnect.
 2.1.1 22.12.2023 Implemented workaround for Homey BLE flaky onDisconnect.
 2.1.0 30.11.2023 Stability improvements.

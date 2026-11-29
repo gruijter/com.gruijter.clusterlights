@@ -34,5 +34,8 @@
   },
   "2.1.2": {
     "en": "Improved error logging and ledService reconnect."
+  },
+  "2.2.0": {
+    "en": "Errors are now shown when a light cannot be reached. Improved reconnecting. Fixed setting red and white. Added 10 languages. Minor other fixes and improvements."
   }
 }
