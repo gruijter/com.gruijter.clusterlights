@@ -1,8 +1,5 @@
 .claude/
 .github/
 AGENTS.md
-
-
-# Added by Homey CLI
-/.homeybuild/
 node_modules/
+/.homeybuild/
